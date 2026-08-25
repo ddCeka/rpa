@@ -14,13 +14,13 @@ flate2 = "1.0.25"
 log = "0.4.17"
 serde = "1.0.150"
 serde-pickle = "1.1.1"
-thiserror = "1.0.37"
+thiserror = "2.0.20"
 
 # Optional.
 glob = { version = "0.3.0", optional = true }
 
 [dev-dependencies]
-criterion = { version = "0.4.0", features = ["html_reports"] }
+criterion = { version = "0.8.2", features = ["html_reports"] }
 
 [features]
 glob = ["dep:glob"]
