@@ -595,7 +595,7 @@ checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
 name = "rpa"
-version = "0.3.3"
+version = "0.3.4"
 dependencies = [
  "clap",
  "glob",
@@ -608,7 +608,7 @@ dependencies = [
 
 [[package]]
 name = "rpalib"
-version = "0.3.3"
+version = "0.3.4"
 dependencies = [
  "criterion",
  "flate2",
