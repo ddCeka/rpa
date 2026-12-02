@@ -1,10 +1,9 @@
-use criterion::{criterion_group, criterion_main, BenchmarkId, Criterion};
+use criterion::{BenchmarkId, Criterion, criterion_group, criterion_main};
 use rpalib::{Record, RpaError};
 use serde_pickle::Value;
 
 fn criterion_benchmark(c: &mut Criterion) {
-    let value =
-        Value::List(vec![Value::List(vec![Value::I64(24), Value::I64(10856)])]);
+    let value = Value::List(vec![Value::List(vec![Value::I64(24), Value::I64(10856)])]);
     c.bench_with_input(BenchmarkId::new("from_value", "()"), &value, |b, v| {
         b.iter(|| {
             Record::from_value(v.clone(), None)?;

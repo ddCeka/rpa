@@ -36,10 +36,7 @@ impl ContentMap {
     pub fn glob(
         &self,
         pattern: &str,
-    ) -> Result<
-        impl Iterator<Item = (&PathBuf, &Content)> + use<'_>,
-        PatternError,
-    > {
+    ) -> Result<impl Iterator<Item = (&PathBuf, &Content)> + use<'_>, PatternError> {
         let pattern = Pattern::from_str(pattern)?;
 
         let iter = self
@@ -54,8 +51,7 @@ impl ContentMap {
     pub fn into_glob(
         self,
         pattern: &str,
-    ) -> Result<impl Iterator<Item = (PathBuf, Content)> + use<>, PatternError>
-    {
+    ) -> Result<impl Iterator<Item = (PathBuf, Content)> + use<>, PatternError> {
         let pattern = Pattern::from_str(pattern)?;
 
         let iter = self
